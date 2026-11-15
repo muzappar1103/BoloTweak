@@ -15,11 +15,11 @@ SHA256: 1a0801449be659f17d929c1922360db4162e9276e00369a179b48c4d565b6cd9
 
 Package: com.dylix.xhsphotosave
 Name: XHS原图保存
-Version: 1.0
+Version: 1.1
 Architecture: iphoneos-arm64e
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
-Installed-Size: 504
+Installed-Size: 484
 Maintainer: 菠萝
 Author: 菠萝
 Description: 小红书笔记的原图 / 实况照片 / 视频一键保存
@@ -42,11 +42,11 @@ Description: 小红书笔记的原图 / 实况照片 / 视频一键保存
  .
   日志：App 沙盒 Documents/XHSPhotoSave.log  
 Depiction: https://muzappar1103.github.io/BoloTweak/sileodepiction/com.dylix.xhsphotosave.html
-Filename: ./debs/com.dylix.xhsphotosave_1.0_iphoneos-arm64e.deb
-Size: 173122
-MD5sum: fd9fc92a2155d011f9ea79d5f1961adf
-SHA1: 2bb840081172bf2f117491143e1156cf153d34f9
-SHA256: c49cba81216ca53868d5e217e7d4f93cfc7fc1832116dd51d3e0d3c62ffb094a
+Filename: ./debs/com.dylix.xhsphotosave_1.1_iphoneos-arm64e.deb
+Size: 177932
+MD5sum: f01a337b96a869dadff2b2c065bc8887
+SHA1: e624542b0f1d52da92399026fc2c4f02f354fc04
+SHA256: 276e65b3579333cab2d2ec98378b9dd2921fe87d2dccff7e7c7be462fc51f4c1
 
 Package: com.shijian.filzatofila
 Name: FilzaToFila
