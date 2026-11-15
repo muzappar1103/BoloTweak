@@ -39,14 +39,12 @@ Description: 小红书笔记的原图 / 实况照片 / 视频一键保存
   3. 勾选要保存的图片 / 视频 / 封面  
   4. 点「保存 N 张」写入系统相册  
   5. 球可拖动，松手吸附到最近的边缘  
- .
-  日志：App 沙盒 Documents/XHSPhotoSave.log  
 Depiction: https://muzappar1103.github.io/BoloTweak/sileodepiction/com.dylix.xhsphotosave.html
 Filename: ./debs/com.dylix.xhsphotosave_1.1_iphoneos-arm64e.deb
-Size: 177932
-MD5sum: f01a337b96a869dadff2b2c065bc8887
-SHA1: e624542b0f1d52da92399026fc2c4f02f354fc04
-SHA256: 276e65b3579333cab2d2ec98378b9dd2921fe87d2dccff7e7c7be462fc51f4c1
+Size: 177888
+MD5sum: f834f1f26c193f6ddb7bdd7506c82dbf
+SHA1: 23eada1ed912dd332d5ce3e9392e63a7f76daee5
+SHA256: 8f43f385c2f0d49cd55b6fa9c74894df58bd31d1517039d256768e0988560416
 
 Package: com.shijian.filzatofila
 Name: FilzaToFila
