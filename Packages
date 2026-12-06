@@ -46,6 +46,22 @@ MD5sum: f834f1f26c193f6ddb7bdd7506c82dbf
 SHA1: 23eada1ed912dd332d5ce3e9392e63a7f76daee5
 SHA256: 8f43f385c2f0d49cd55b6fa9c74894df58bd31d1517039d256768e0988560416
 
+Package: com.muzappar.ghtrans
+Name: GitHub Trans
+Version: 1.1.0
+Architecture: iphoneos-arm64e
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000) | ellekit
+Installed-Size: 704
+Maintainer: 菠萝
+Author: 菠萝
+Description: GitHub 应用内一键英译中插件：单击悬浮液态球（菠萝图标），将当前页面英文（含 Release/README 网页正文）就地覆盖为简体中文；再单击恢复英文。悬浮球支持全屏拖动、边缘吸附、水滴形变、3 秒自动折叠，长按打开设置。基于 DeepSeek API（模型可选 v4-flash / chat），支持译文缓存、忽略词与忽略页面、超时重试。仅注入 com.github.stormbreaker.prod，不影响其他应用。
+Filename: ./debs/com.muzappar.ghtrans_1.1.0_iphoneos-arm64e.deb
+Size: 209008
+MD5sum: 6ce419dded3900bc2bd111f91589e7d4
+SHA1: 9e4c9743e8fef379ba4e147c22f6dd9e7d118ec0
+SHA256: e1209ea23a2148c0d55cbf2f67340f3c9587587ae01ef2f0f1b6b75e29826d59
+
 Package: com.shijian.filzatofila
 Name: FilzaToFila
 Version: 0.0.14-2+debug
